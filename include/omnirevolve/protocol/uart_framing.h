@@ -21,6 +21,7 @@ typedef enum {
     RESP_ACK  = 0x00,
     RESP_DONE = 0x01,
     RESP_BUSY = 0x02,
+    RESP_INFO = 0x03,
     RESP_ERR  = 0xFF
 } resp_status_t;
 
